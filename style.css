@@ -1,0 +1,199 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 20px;
+    background-color: rgb(15, 4, 47);
+}
+
+.logo {
+    width: 10%;
+    /* background-color: rgb(108, 119, 119); */
+}
+
+.logo img {
+    width: 40%;
+}
+
+.logo h4 {
+    margin: 7px;
+}
+
+nav span {
+    display: flex;
+    align-items: center;
+    color: white;
+    font-size: 30px;
+}
+
+.nav-btn {
+    width: 40%;
+    display: flex;
+    align-items: center;
+
+    /* color: white; */
+    /* background-color: rgb(140, 213, 213); */
+}
+
+.nav-btn ul {
+    display: flex;
+    /* align-items: center; */
+    width: 100%;
+    justify-content: space-between;
+}
+
+.nav-btn ul li {
+    list-style: none;
+
+}
+
+a {
+    text-decoration: none;
+    color: rgb(250, 246, 246);
+
+}
+
+.dn {
+    display: none;
+}
+
+.menu-icon1 {
+    width: 35px;
+    height: 5px;
+    background-color: white;
+    margin: 6px 0;
+}
+
+.btnsection {
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    /* padding: 10px; */
+}
+
+.btnsection button {
+    padding: 3px 30px;
+    font-size: 20px;
+    background-color: rgb(15, 4, 47);
+    border: 2px solid white;
+    color: white;
+
+}
+
+.first {
+    display: flex;
+    justify-content: space-between;
+}
+
+.first1 {
+    width: 50%;
+    background-color: rgb(15, 4, 47);
+}
+
+.first1 h1 {
+    /* margin-right: 40px; */
+    padding: 60px 0 0 90px;
+    font-size: 80px;
+    width: 100%;
+    color: white;
+    /* display: flex; */
+    /* align-items: center; */
+    /* justify-content: center; */
+    /* background-color: antiquewhite; */
+}
+
+.first1 p {
+    padding: 40px 0 0 90px;
+    font-size: 20px;
+    color: white;
+}
+
+.first1 span button {
+    padding: 4px 20px;
+    margin: 40px 90px;
+    font-size: 20px;
+    background-color: rgb(15, 4, 47);
+    border: 2px solid white;
+    color: white;
+}
+
+.first2 {
+    width: 50%;
+    /* background-color: aquamarine; */
+    background-color: rgb(15, 4, 47);
+
+}
+
+.first2 img {
+    width: 80%;
+    margin: 60px;
+    /* height: 80vh; */
+    /* height: auto; */
+}
+
+/* .first1 span h3{
+            color: aquamarine;
+            background-color: blueviolet
+        } */
+.ft h2 {
+    display: none;
+}
+
+.ft img {
+    display: none;
+}
+
+@media (max-width:768px) {
+    .dn {
+        display: block;
+        width: 10%;
+    }
+
+    .logo img {
+        width: 100%;
+    }
+
+    .first1 h1 {
+        display: none;
+    }
+
+    .first1 span button {
+        width: 40%;
+    }
+
+    .ft h2 {
+        margin: 40px 90px;
+        display: block;
+        color: white;
+        font-size: 20px;
+    }
+
+    .ft img {
+        display: block;
+        width: 100%;
+        margin: 10px;
+    }
+
+    .first2 {
+        display: none;
+
+    }
+
+    .first1 {
+        width: 100%;
+        /* height: 70vh; */
+    }
+
+    .db {
+        display: none !important;
+    }
+
+    .btnsection {
+        display: none;
+    }
+}
