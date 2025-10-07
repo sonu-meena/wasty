@@ -167,7 +167,7 @@ a {
     }
 
     .ft h2 {
-        margin: 40px 90px;
+        margin: 40px 10px;
         display: block;
         color: white;
         font-size: 20px;
@@ -175,13 +175,16 @@ a {
 
     .ft img {
         display: block;
-        width: 100%;
+        width: 90%;
         margin: 10px;
     }
-
     .first2 {
         display: none;
 
+    }
+    .first1 p{
+        width: 90%;
+        /* margin: 0; */
     }
 
     .first1 {
